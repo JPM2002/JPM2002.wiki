@@ -1,6 +1,7 @@
 ## Introduction to LeetCode
 
-LeetCode... during the rest of your career you will hear that you must start early on doing LeetCode to get a good job. They must be right so I hope you are a Freshman/Sophomore reading this to start learning LeetCode. But if you are not, don't worry, it is all about discipline. LeetCode is on eo fthe most used plataforms for practicing and getting good at problem-solving skills in Computer Science. It is a great resourec for individuals preparing for technical interviews, competitive programming, or just getting better at algorithmic thinking. **Tip:** Instead of trying to learn all the data structures and algorithms in one night, start learning early and in time intervals. Set an schedule and follow it. It's all about consistency. Best of luck
+LeetCode... during the rest of your career you will hear that you must start early on doing LeetCode to get a good job. They must be right so I hope you are a Freshman/Sophomore reading this to start learning LeetCode. But if you are not, don't worry, it is all about discipline. LeetCode is on eo fthe most used plataforms for practicing and getting good at problem-solving skills in Computer Science. It is a great resourec for individuals preparing for technical interviews, competitive programming, or just getting better at algorithmic thinking.
+ **Tip:** Instead of trying to learn all the data structures and algorithms in one night, start learning early and in time intervals. Set an schedule and follow it. It's all about consistency. Best of luck
 
 ### Why LeetCode?
 
