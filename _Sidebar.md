@@ -1,7 +1,7 @@
 
 ## Table of Contents
 
-  - [Home](Home.md)
+  - [Home](https://github.com/JPM2002/JPM2002/wiki)
 
 
 <details>
