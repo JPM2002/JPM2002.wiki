@@ -74,31 +74,7 @@ This Wiki is divided into the following categories, each designed to encapsulate
 10. **Technical Writing and Open Source**  
     Resources to improve documentation skills, write technical blogs, and contribute to open-source projects.
 
-## Contribution Guidelines
-
-This Wiki thrives on collaboration. To contribute:
-- Follow the style guide provided in the repository.
-- Ensure content is detailed, accurate, and well-structured.
-- Cite references where applicable.
-- Propose new sections or updates via pull requests.
-
-## Who Is This For?
-
-This repository is designed for developers, learners, and enthusiasts who:
-- Seek a structured approach to mastering programming and related fields.
-- Wish to document their learning in a way that benefits others.
-- Aim to bridge the gap between theoretical knowledge and practical application.
-
-Whether you’re just starting or looking to expand your expertise, this Wiki offers a pathway to growth and understanding.
-
-## Getting Started
-
-1. Clone the repository to your local machine:
-   ```
-   git clone <repository-url>
-   ```
-2. Explore the directories to access resources on topics of interest.
-3. Check the `Contributions` section for ways to get involved.
+Note: For the time bein gi have not find any way to be able to make contributions to a wiki. Because this is my personal account, so i will se if I end up compiling all in another repository to get more feedback and support (11/21/2024)
 
 ---
 
