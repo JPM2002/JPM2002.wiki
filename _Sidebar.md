@@ -80,7 +80,7 @@
 <details>
   <summary>9. Problem Solving and Competitive Programming</summary>
 
-  - [LeetCode Solutions](Problem_Solving/LeetCode.md) [Buffering]
+  - [LeetCode ](https://github.com/JPM2002/JPM2002/wiki/Leetcode) [Buffering]
   - [HackerRank Solutions](Problem_Solving/HackerRank.md) [Buffering]
   - [Codeforces Solutions](Problem_Solving/Codeforces.md) [Buffering]
 
