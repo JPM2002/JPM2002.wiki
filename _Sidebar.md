@@ -1,4 +1,3 @@
-# Sidebar Navigation
 
 ## Table of Contents
 
