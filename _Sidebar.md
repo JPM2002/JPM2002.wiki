@@ -8,7 +8,6 @@
 
   #### 🌐 Introduction
   - [What is AWS?](https://github.com/JPM2002/JPM2002/wiki/Introduction-to-AWS:-What-It-Is-and-Why-It-Matters)
-  - [Why Use AWS? (Real-World Examples)](https://github.com/JPM2002/JPM2002/wiki/Why-Use-AWS%3F-(Real-World-Examples))
   - [Overview of the AWS Free Tier](https://github.com/JPM2002/JPM2002/wiki/Getting-Started-with-the-AWS-Free-Tier)
 
   ---
